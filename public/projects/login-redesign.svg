@@ -1,0 +1,54 @@
+<svg width="960" height="600" viewBox="0 0 960 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="600" fill="#0E0E12" />
+  <!-- Left Card: Before (UX Friction) -->
+  <rect x="58" y="64" width="384" height="472" rx="18" fill="#141418" stroke="#27272A" stroke-width="1.5" />
+  <rect x="82" y="90" width="138" height="26" rx="13" fill="#27272A" />
+  <text x="98" y="107" fill="#A1A1AA" font-family="monospace" font-size="11">BEFORE // AUDIT</text>
+  <text x="82" y="148" fill="#A1A1AA" font-family="sans-serif" font-weight="600" font-size="18">Cluttered Login Flow</text>
+  <!-- Cluttered elements -->
+  <rect x="82" y="176" width="336" height="36" rx="6" fill="#1A1A20" stroke="#3F3F46" stroke-dasharray="4 4" />
+  <rect x="82" y="224" width="336" height="36" rx="6" fill="#1A1A20" stroke="#3F3F46" stroke-dasharray="4 4" />
+  <rect x="82" y="272" width="160" height="30" rx="6" fill="#27272A" />
+  <rect x="258" y="272" width="160" height="30" rx="6" fill="#27272A" />
+  <rect x="82" y="318" width="104" height="28" rx="6" fill="#27272A" />
+  <rect x="198" y="318" width="104" height="28" rx="6" fill="#27272A" />
+  <rect x="314" y="318" width="104" height="28" rx="6" fill="#27272A" />
+  <text x="82" y="390" fill="#71717A" font-family="monospace" font-size="11">ISSUES FOUND:</text>
+  <text x="82" y="414" fill="#A1A1AA" font-family="sans-serif" font-size="12">• Weak visual hierarchy &amp; competing CTAs</text>
+  <text x="82" y="438" fill="#A1A1AA" font-family="sans-serif" font-size="12">• Excess options slow decisions (Hick's Law)</text>
+  <text x="82" y="462" fill="#A1A1AA" font-family="sans-serif" font-size="12">• Small target zones &amp; unclear inputs</text>
+
+  <!-- Center Arrow -->
+  <circle cx="480" cy="300" r="24" fill="#8B5CF6" />
+  <path d="M472 300H488M488 300L482 294M488 300L482 306" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Right Card: After (Redesigned UI) -->
+  <rect x="518" y="64" width="384" height="472" rx="18" fill="#14131D" stroke="#8B5CF6" stroke-width="1.6" />
+  <rect x="542" y="90" width="168" height="26" rx="13" fill="#8B5CF6" fill-opacity="0.2" stroke="#8B5CF6" stroke-opacity="0.5" />
+  <text x="558" y="107" fill="#C4B5FD" font-family="monospace" font-size="11">AFTER // REDESIGN</text>
+  <text x="542" y="150" fill="#F5F5F5" font-family="sans-serif" font-weight="700" font-size="22">Welcome Back</text>
+  <text x="542" y="172" fill="#A1A1AA" font-family="sans-serif" font-size="12">Streamlined single-focus authentication</text>
+
+  <!-- Clear Input 1 -->
+  <text x="542" y="210" fill="#E4E4E7" font-family="sans-serif" font-size="11">Email Address</text>
+  <rect x="542" y="220" width="336" height="44" rx="10" fill="#09090B" stroke="#3F3F46" />
+  <text x="558" y="246" fill="#71717A" font-family="sans-serif" font-size="12">name@company.com</text>
+
+  <!-- Clear Input 2 -->
+  <text x="542" y="290" fill="#E4E4E7" font-family="sans-serif" font-size="11">Password</text>
+  <rect x="542" y="300" width="336" height="44" rx="10" fill="#09090B" stroke="#8B5CF6" />
+  <text x="558" y="326" fill="#F5F5F5" font-family="sans-serif" font-size="12">••••••••••••</text>
+
+  <!-- Prominent Fitts's Law CTA -->
+  <rect x="542" y="368" width="336" height="48" rx="12" fill="#8B5CF6" />
+  <text x="668" y="397" fill="#FFFFFF" font-family="sans-serif" font-weight="600" font-size="14">Sign In →</text>
+
+  <!-- Law callout badges -->
+  <rect x="542" y="446" width="160" height="58" rx="10" fill="#09090B" stroke="#27272A" />
+  <text x="556" y="470" fill="#C4B5FD" font-family="monospace" font-size="10">FITTS'S LAW</text>
+  <text x="556" y="488" fill="#A1A1AA" font-family="sans-serif" font-size="11">48px Primary Target</text>
+
+  <rect x="718" y="446" width="160" height="58" rx="10" fill="#09090B" stroke="#27272A" />
+  <text x="732" y="470" fill="#C4B5FD" font-family="monospace" font-size="10">HICK'S LAW</text>
+  <text x="732" y="488" fill="#A1A1AA" font-family="sans-serif" font-size="11">Reduced Choices</text>
+</svg>

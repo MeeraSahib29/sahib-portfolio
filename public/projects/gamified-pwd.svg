@@ -1,0 +1,66 @@
+<svg width="960" height="600" viewBox="0 0 960 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="600" fill="#0D0D12" />
+  <rect x="58" y="48" width="844" height="504" rx="18" fill="#13131A" stroke="#27272A" stroke-width="1.5" />
+
+  <!-- Top bar -->
+  <rect x="88" y="76" width="784" height="48" rx="12" fill="#1A1A23" stroke="#27272A" />
+  <text x="112" y="105" fill="#F5F5F5" font-family="sans-serif" font-weight="700" font-size="14">ACCESSLEARN // TTS STUDIO</text>
+  <rect x="620" y="88" width="110" height="24" rx="12" fill="#8B5CF6" fill-opacity="0.2" stroke="#8B5CF6" />
+  <text x="642" y="104" fill="#C4B5FD" font-family="monospace" font-size="10">DJANGO + JS</text>
+  <rect x="744" y="88" width="108" height="24" rx="12" fill="#27272A" />
+  <text x="762" y="104" fill="#E4E4E7" font-family="monospace" font-size="10">HIGH CONTRAST</text>
+
+  <!-- Main TTS Lesson Card -->
+  <rect x="88" y="144" width="500" height="236" rx="16" fill="#181625" stroke="#8B5CF6" stroke-opacity="0.5" />
+  <text x="114" y="178" fill="#C4B5FD" font-family="monospace" font-size="11">TEXT-TO-SPEECH MODULE</text>
+  <text x="114" y="212" fill="#F5F5F5" font-family="sans-serif" font-weight="700" font-size="22">Interactive Voice Lesson</text>
+  <text x="114" y="236" fill="#A1A1AA" font-family="sans-serif" font-size="12">Adaptive speed, audio cues, and accessible controls for PWDs.</text>
+
+  <!-- Audio Waveform Bars -->
+  <rect x="114" y="266" width="448" height="86" rx="12" fill="#09090B" stroke="#27272A" />
+  <circle cx="154" cy="309" r="20" fill="#8B5CF6" />
+  <polygon points="149,300 149,318 164,309" fill="#FFFFFF" />
+  <rect x="196" y="295" width="8" height="28" rx="4" fill="#8B5CF6" />
+  <rect x="214" y="283" width="8" height="52" rx="4" fill="#A78BFA" />
+  <rect x="232" y="291" width="8" height="36" rx="4" fill="#8B5CF6" />
+  <rect x="250" y="277" width="8" height="64" rx="4" fill="#C4B5FD" />
+  <rect x="268" y="289" width="8" height="40" rx="4" fill="#8B5CF6" />
+  <rect x="286" y="299" width="8" height="20" rx="4" fill="#6D28D9" />
+  <rect x="304" y="285" width="8" height="48" rx="4" fill="#A78BFA" />
+  <rect x="322" y="293" width="8" height="32" rx="4" fill="#8B5CF6" />
+  <rect x="340" y="281" width="8" height="56" rx="4" fill="#C4B5FD" />
+  <rect x="358" y="297" width="8" height="24" rx="4" fill="#52525B" />
+  <rect x="376" y="292" width="8" height="34" rx="4" fill="#52525B" />
+  <rect x="394" y="288" width="8" height="42" rx="4" fill="#52525B" />
+  <text x="434" y="314" fill="#A1A1AA" font-family="monospace" font-size="11">1.0x VOICE</text>
+
+  <!-- Right Gamification Card -->
+  <rect x="608" y="144" width="264" height="236" rx="16" fill="#181920" stroke="#27272A" />
+  <text x="632" y="178" fill="#C4B5FD" font-family="monospace" font-size="11">GAMIFICATION</text>
+  <text x="632" y="210" fill="#F5F5F5" font-family="sans-serif" font-weight="700" font-size="18">XP &amp; Milestones</text>
+  <rect x="632" y="230" width="216" height="12" rx="6" fill="#09090B" />
+  <rect x="632" y="230" width="156" height="12" rx="6" fill="#8B5CF6" />
+  <rect x="632" y="262" width="216" height="42" rx="10" fill="#09090B" stroke="#27272A" />
+  <text x="648" y="287" fill="#E4E4E7" font-family="sans-serif" font-size="12">Daily Streak Reward</text>
+  <rect x="632" y="314" width="216" height="42" rx="10" fill="#09090B" stroke="#27272A" />
+  <text x="648" y="339" fill="#E4E4E7" font-family="sans-serif" font-size="12">Audio Quiz Badge</text>
+
+  <!-- Bottom Feature Cards -->
+  <rect x="88" y="400" width="250" height="124" rx="14" fill="#181920" stroke="#27272A" />
+  <text x="112" y="434" fill="#C4B5FD" font-family="monospace" font-size="10">PERSONALIZATION</text>
+  <text x="112" y="460" fill="#F5F5F5" font-family="sans-serif" font-weight="600" font-size="14">Adaptive Pacing</text>
+  <rect x="112" y="478" width="180" height="8" rx="4" fill="#27272A" />
+  <rect x="112" y="494" width="140" height="8" rx="4" fill="#27272A" />
+
+  <rect x="355" y="400" width="250" height="124" rx="14" fill="#181920" stroke="#27272A" />
+  <text x="379" y="434" fill="#C4B5FD" font-family="monospace" font-size="10">COMMUNITY</text>
+  <text x="379" y="460" fill="#F5F5F5" font-family="sans-serif" font-weight="600" font-size="14">Peer Support Hub</text>
+  <rect x="379" y="478" width="180" height="8" rx="4" fill="#27272A" />
+  <rect x="379" y="494" width="140" height="8" rx="4" fill="#27272A" />
+
+  <rect x="622" y="400" width="250" height="124" rx="14" fill="#181920" stroke="#27272A" />
+  <text x="646" y="434" fill="#C4B5FD" font-family="monospace" font-size="10">FULL STACK</text>
+  <text x="646" y="460" fill="#F5F5F5" font-family="sans-serif" font-weight="600" font-size="14">Python + Django Core</text>
+  <rect x="646" y="478" width="180" height="8" rx="4" fill="#27272A" />
+  <rect x="646" y="494" width="140" height="8" rx="4" fill="#27272A" />
+</svg>

@@ -1,0 +1,47 @@
+<svg width="640" height="760" viewBox="0 0 640 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="halo" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0.28" />
+      <stop offset="55%" stop-color="#F97316" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="suitGrad" x1="320" y1="430" x2="320" y2="760" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E1E22" />
+      <stop offset="100%" stop-color="#111114" />
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="160" y1="120" x2="480" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#27272A" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.35" />
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#27272A" stroke-width="0.8" stroke-opacity="0.5" />
+    </pattern>
+  </defs>
+
+  <rect width="640" height="760" fill="#111114" />
+  <rect width="640" height="760" fill="url(#grid)" />
+  <rect width="640" height="760" fill="url(#halo)" />
+
+  <rect x="28" y="28" width="584" height="704" rx="20" stroke="#27272A" stroke-width="1.2" />
+  <circle cx="320" cy="310" r="190" stroke="url(#ringGrad)" stroke-width="1.2" stroke-dasharray="6 6" />
+  <circle cx="320" cy="310" r="142" stroke="#27272A" stroke-width="1" />
+
+  <path d="M138 732C146 575 218 498 320 498C422 498 494 575 502 732H138Z" fill="url(#suitGrad)" stroke="#3F3F46" stroke-width="1.5" />
+  <path d="M266 504L320 582L374 504" stroke="#F97316" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="286" y="428" width="68" height="82" rx="28" fill="#1A1A20" stroke="#3F3F46" stroke-width="1.5" />
+  <rect x="234" y="218" width="172" height="224" rx="86" fill="#18181D" stroke="#52525B" stroke-width="1.8" />
+  <path d="M236 294C238 232 276 200 324 200C374 200 406 232 406 290C388 262 356 250 318 250C280 250 252 264 236 294Z" fill="#27272E" />
+  <rect x="260" y="302" width="50" height="32" rx="10" stroke="#FB923C" stroke-width="2" fill="#09090B" fill-opacity="0.45" />
+  <rect x="330" y="302" width="50" height="32" rx="10" stroke="#FB923C" stroke-width="2" fill="#09090B" fill-opacity="0.45" />
+  <line x1="310" y1="316" x2="330" y2="316" stroke="#FB923C" stroke-width="2" />
+
+  <path d="M48 64V48H64" stroke="#F97316" stroke-width="2" stroke-linecap="round" />
+  <path d="M592 64V48H576" stroke="#F97316" stroke-width="2" stroke-linecap="round" />
+  <path d="M48 696V712H64" stroke="#F97316" stroke-width="2" stroke-linecap="round" />
+  <path d="M592 696V712H576" stroke="#F97316" stroke-width="2" stroke-linecap="round" />
+
+  <rect x="170" y="646" width="300" height="44" rx="22" fill="#09090B" fill-opacity="0.88" stroke="#27272A" />
+  <circle cx="196" cy="668" r="5" fill="#10B981" />
+  <text x="214" y="673" fill="#E4E4E7" font-family="monospace" font-size="13" letter-spacing="1.2">PORTRAIT // REPLACE WITH PHOTO</text>
+</svg>
